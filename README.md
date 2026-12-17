@@ -2,7 +2,6 @@
 
 [![Latest Version on Packagist][ico-version]][link-packagist]
 [![Software License][ico-license]](LICENSE.md)
-[![Buy us a tree][ico-treeware]][link-treeware]
 [![Build Status][ico-github-actions]][link-github-actions]
 [![Total Downloads][ico-downloads]][link-downloads]
 [![Maintained by SWIS][ico-swis]][link-swis]
@@ -182,15 +181,12 @@ If you discover any security related issues, please email security@swis.nl inste
 
 Apache License 2.0. All notable changes to the original work can be found in [CHANGELOG](CHANGELOG.md). Please see [License File](LICENSE.md) for more information.
 
-This package is [Treeware](https://treeware.earth). If you use it in production, then we ask that you [**buy the world a tree**][link-treeware] to thank us for our work. By contributing to the Treeware forest you’ll be creating employment for local families and restoring wildlife habitats.
-
 ## SWIS :heart: Open Source
 
 [SWIS][link-swis] is a web agency from Leiden, the Netherlands. We love working with open source software.
 
 [ico-version]: https://img.shields.io/packagist/v/swisnl/openapi-spec-generator.svg?style=flat-square
 [ico-license]: https://img.shields.io/packagist/l/swisnl/openapi-spec-generator?style=flat-square
-[ico-treeware]: https://img.shields.io/badge/Treeware-%F0%9F%8C%B3-lightgreen.svg?style=flat-square
 [ico-github-actions]: https://img.shields.io/github/actions/workflow/status/swisnl/openapi-spec-generator/tests.yml?label=tests&branch=master&style=flat-square
 [ico-downloads]: https://img.shields.io/packagist/dt/swisnl/openapi-spec-generator.svg?style=flat-square
 [ico-swis]: https://img.shields.io/badge/%F0%9F%9A%80-maintained%20by%20SWIS-%230737A9.svg?style=flat-square
@@ -198,6 +194,5 @@ This package is [Treeware](https://treeware.earth). If you use it in production,
 [link-packagist]: https://packagist.org/packages/swisnl/openapi-spec-generator
 [link-github-actions]: https://github.com/swisnl/openapi-spec-generator/actions/workflows/tests.yml
 [link-downloads]: https://packagist.org/packages/swisnl/openapi-spec-generator
-[link-treeware]: https://plant.treeware.earth/swisnl/openapi-spec-generator
 [link-contributors]: ../../contributors
 [link-swis]: https://www.swis.nl
